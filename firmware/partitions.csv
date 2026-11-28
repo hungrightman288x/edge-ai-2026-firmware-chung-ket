@@ -1,0 +1,6 @@
+# Bang phan vung cua doi: app 3 MB (model + firmware ~1,47 MB; ban BTC "single app large" chi 1,5 MB, con 4%).
+# Van nam trong flash 4 MB (CONFIG_ESPTOOLPY_FLASHSIZE_4MB nhu BTC) -> nap duoc tren moi board >= 4 MB, ke ca N16R8.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x6000
+phy_init, data, phy,     0xf000,   0x1000
+factory,  app,  factory, 0x10000,  0x300000
